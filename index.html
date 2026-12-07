@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terrenos en Cuenca · Menú principal</title>
+<style>
+  :root{--azul:#1F4E78;--azul2:#2E75B6;--naranja:#ED7D31;--fondo:#F4F7FB;--texto:#1D2733;--suave:#5B6B7C;--borde:#DDE5EE}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Roboto,system-ui,-apple-system,Arial,sans-serif;background:var(--fondo);color:var(--texto);min-height:100vh;display:flex;flex-direction:column}
+  header{background:linear-gradient(125deg,#0F2C47,var(--azul) 60%,#2E75B6);color:#fff;padding:54px 32px 64px;text-align:center}
+  header .eyebrow{font-size:12.5px;letter-spacing:2px;text-transform:uppercase;opacity:.8;font-weight:700}
+  header h1{margin:10px 0 10px;font-size:36px}
+  header p{margin:0 auto;max-width:720px;opacity:.9;font-size:16px;line-height:1.5}
+  main{flex:1;width:100%;max-width:1120px;margin:-36px auto 0;padding:0 24px 40px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-content:start}
+  a.tarjeta{display:flex;flex-direction:column;background:#fff;border:1px solid var(--borde);border-radius:18px;text-decoration:none;color:inherit;overflow:hidden;box-shadow:0 6px 20px rgba(15,44,71,.08);transition:transform .2s, box-shadow .2s}
+  a.tarjeta:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(15,44,71,.16)}
+  .ilustra{height:190px;background:#EAF1F8;display:flex;align-items:center;justify-content:center}
+  .cuerpo{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .num{display:inline-block;background:var(--azul);color:#fff;font-size:12px;font-weight:700;border-radius:7px;padding:3px 9px;letter-spacing:.4px;width:max-content}
+  .cuerpo h2{margin:0;font-size:22px;color:var(--azul)}
+  .cuerpo p{margin:0;color:var(--suave);line-height:1.5;font-size:14.5px}
+  .cuerpo ul{margin:4px 0 0;padding-left:18px;color:var(--texto);font-size:14px;line-height:1.7}
+  .ir{margin-top:auto;padding-top:12px;font-weight:700;color:var(--azul2)}
+  a.tarjeta:hover .ir{color:var(--naranja)}
+  footer{text-align:center;font-size:12.5px;color:var(--suave);padding:0 24px 28px}
+  @media (max-width:820px){main{grid-template-columns:1fr}header h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Estadística analítica</div>
+  <h1>Terrenos en venta en Cuenca</h1>
+  <p>Análisis de 195 terrenos de la base TERRENOSFINAL4: comparación de alternativas para elegir la mejor compra y modelo de regresión lineal entre el valor y el metraje.</p>
+</header>
+
+<main>
+  <a class="tarjeta" href="terrenos.html">
+    <div class="ilustra">
+      <svg viewBox="0 0 260 160" width="260" height="160" aria-hidden="true">
+        <path d="M20,40 L70,22 L110,38 L100,80 L52,92 L24,74Z" fill="#9BC4E2" stroke="#fff" stroke-width="3"/>
+        <path d="M110,38 L160,30 L176,66 L140,92 L100,80Z" fill="#F9D27A" stroke="#fff" stroke-width="3"/>
+        <path d="M52,92 L100,80 L140,92 L128,132 L70,138Z" fill="#A9D59A" stroke="#fff" stroke-width="3"/>
+        <path d="M176,66 L222,58 L240,104 L196,128 L140,92Z" fill="#F4A6A6" stroke="#fff" stroke-width="3"/>
+        <path d="M140,92 L196,128 L170,148 L128,132Z" fill="#C7B6E6" stroke="#fff" stroke-width="3"/>
+        <circle cx="152" cy="62" r="9" fill="#ED7D31"/><path d="M152,71 L152,86" stroke="#ED7D31" stroke-width="3"/>
+        <text x="166" y="52" font-size="12" font-weight="700" fill="#1F4E78" font-family="Segoe UI,Arial">★ Mejor opción</text>
+      </svg>
+    </div>
+    <div class="cuerpo">
+      <span class="num">DASHBOARD 1</span>
+      <h2>Alternativas de terrenos en Cuenca</h2>
+      <p>Mapa interactivo por parroquias para comparar precios y elegir el mejor terreno según tus prioridades.</p>
+      <ul>
+        <li>Mapa del cantón Cuenca coloreado por costo por m²</li>
+        <li>Pesos W<sub>i</sub> por criterio, ranking y mejor opción</li>
+        <li>Estadística descriptiva: CV, asimetría, curtosis y polígono de frecuencias</li>
+      </ul>
+      <span class="ir">Abrir dashboard 1 →</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="regresion.html">
+    <div class="ilustra">
+      <svg viewBox="0 0 260 160" width="260" height="160" aria-hidden="true">
+        <line x1="30" y1="135" x2="240" y2="135" stroke="#7A8A9A" stroke-width="2"/><line x1="30" y1="135" x2="30" y2="15" stroke="#7A8A9A" stroke-width="2"/>
+        <line x1="30" y1="82" x2="240" y2="82" stroke="#7A8A9A" stroke-width="1.5" stroke-dasharray="6 5"/>
+        <g fill="#1F4E78" fill-opacity=".7"><circle cx="50" cy="118" r="5"/><circle cx="68" cy="104" r="5"/><circle cx="80" cy="120" r="5"/><circle cx="98" cy="96" r="5"/><circle cx="112" cy="104" r="5"/><circle cx="128" cy="80" r="5"/><circle cx="146" cy="88" r="5"/><circle cx="160" cy="66" r="5"/><circle cx="176" cy="72" r="5"/><circle cx="194" cy="50" r="5"/><circle cx="210" cy="58" r="5"/><circle cx="226" cy="38" r="5"/></g>
+        <line x1="36" y1="124" x2="236" y2="38" stroke="#ED7D31" stroke-width="4"/>
+        <text x="150" y="150" font-size="13" font-weight="700" fill="#1F4E78" font-family="Consolas,monospace">ŷ = θ₀ + θ₁x</text>
+      </svg>
+    </div>
+    <div class="cuerpo">
+      <span class="num">DASHBOARD 2</span>
+      <h2>Regresión lineal: Valor vs Metraje</h2>
+      <p>Modelo matemático por mínimos cuadrados para explicar el valor de un terreno a partir de su superficie.</p>
+      <ul>
+        <li>Diagrama de dispersión con la recta de regresión</li>
+        <li>Función de costo J(θ<sub>0</sub>, θ<sub>1</sub>), MSE y gráficos interactivos de θ<sub>0</sub> y θ<sub>1</sub></li>
+        <li>Covarianza, r de Pearson y R² con su interpretación de 0 a 1</li>
+      </ul>
+      <span class="ir">Abrir dashboard 2 →</span>
+    </div>
+  </a>
+</main>
+
+<footer>Estadística Analítica · Datos: TERRENOSFINAL4 (anuncios de venta de terrenos en Cuenca y Santa Isabel)</footer>
+</body>
+</html>
